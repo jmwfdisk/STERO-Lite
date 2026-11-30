@@ -29,6 +29,7 @@ GitHub Pages는 CSS·JS를 10분(`max-age=600`) 캐시한다. `styles.css`·`scr
 ## 배포 절차
 
 - `main`에 업스트림이 없어 `git push`만 하면 실패한다 — `git push origin main`. 푸시 전에 사용자 승인을 받고, 1~2분 뒤 `curl`로 라이브 반영을 확인한다
+- 이 저장소는 앱 세션(Android, STÉRO Music iOS)도 함께 쓴다 — 법적 문서를 그쪽에서 직접 고쳐 커밋·푸시하고, 이쪽의 미푸시 커밋이 함께 올라가기도 한다. 시작할 때 `git status`·`git log -5`를 본다
 - 작업 트리에 다른 세션의 미커밋 변경(예: 시행일이 `2026-__-__` 자리표시인 약관 개정안)이 남아 있을 수 있다. `git add -A` 대신 파일을 지정해 커밋하고, 자리표시가 남은 법적 문서는 커밋·푸시하지 않는다
 - 커밋 메시지: `feat:`·`fix:`·`style:`·`assets:`·`docs:`(내부 문서)·`terms:`(약관·방침 개정, 시행일을 함께 적음) 접두어 + 한글 설명
 
@@ -52,7 +53,7 @@ python3 -m http.server 8000   # http://localhost:8000
 - **STÉRO Lite iOS**: 지금 App Store에 있는 기존 iOS 앱(`com.STERO-Lite`, 링크 `…/stero-lite/id6758091280`). 홈페이지에서는 이 이름으로 부른다(예전 표기 "STÉRO MUSIC"은 쓰지 않음)
 - **STÉRO Music**: 새로 나올 iOS 앱(`com.stero.music`, v1.0) — **출시 예정**으로 표기하고 받기 링크를 달지 않는다. 리듬 게임 캐릭터·광장은 이 앱의 기능
 - **STÉRO Lite**(Android): Google Play 정식 출시(2026-11-26 스토어 "새로운 기능"의 정식 출시 노트로 확인). 메뉴처럼 둘을 구분해야 하는 곳에서는 "Lite Android"
-- 법적 문서(2.2, `8b988b8`)는 iOS 앱을 "STÉRO Music (이전 이름 STÉRO Lite)"라고 적고 있어 위 결정과 다르다 — 고칠지는 사용자 확인이 필요한 열린 과제. 과거 변경 이력 문단의 옛 이름은 기록이므로 고치지 않는다
+- 법적 문서도 2026-11-30 개정(`faa76a2`)으로 같은 표기를 쓴다: 적용 앱 "iOS — STÉRO Lite iOS · STÉRO Music(출시 예정), Android — STÉRO Lite". STÉRO Music이 출시되면 홈페이지와 법적 문서의 "출시 예정"을 함께 정리한다. 과거 변경 이력 문단의 옛 이름은 기록이므로 고치지 않는다
 - 운영 주체 표기: STÉRO (이하 "회사")
 
 ## 법적 문서 개정 규칙
